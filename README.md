@@ -1,2 +1,2 @@
 # elastic-automation
-Automation related to the Elastic deployments
+The repository contains the automation related to the ELK and Elastic agents. 
